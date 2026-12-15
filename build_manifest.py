@@ -47,8 +47,20 @@ def product_lines(path: Path) -> list[str]:
     return lines
 
 
+def split_metadata(lines: list[str]) -> tuple[list[str], dict]:
+    metadata = {"category": "Otros", "tags": []}
+    lines = lines.copy()
+    while lines and lines[-1].startswith(("@category:", "@tags:")):
+        key, value = lines.pop().split(":", 1)
+        if key == "@category":
+            metadata["category"] = value.strip() or "Otros"
+        else:
+            metadata["tags"] = list(dict.fromkeys(t.strip() for t in value.split(",") if t.strip()))
+    return lines, metadata
+
+
 def warn_about_product_text(path: Path) -> None:
-    lines = product_lines(path)
+    lines, _ = split_metadata(product_lines(path))
     line_count = len(lines)
     warnings = []
 
@@ -84,9 +96,11 @@ def build_manifest() -> list[dict[str, object]]:
     for text_file in text_files:
         product_id = text_file.stem
         warn_about_product_text(text_file)
+        _, metadata = split_metadata(product_lines(text_file))
         manifest.append(
             {
                 "id": product_id,
+                **metadata,
                 "text": text_file.name,
                 "images": matching_images(product_id),
             }

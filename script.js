@@ -6,13 +6,14 @@ const CONTENT = {
 };
 
 const FALLBACK_LANDING =
-  "Muebles y objetos usados listos para una nueva casa.\nRevisa el catálogo y consulta por el artículo que te interese.";
+  "Lleve ya, lleve ya, vendo BARATO.\nSe retira por Villa Urquiza.";
 const FALLBACK_CONTACT =
   "Para consultar por un artículo, escribinos indicando el nombre del producto.";
 
 const state = {
   products: [],
   hideSold: false,
+  selectedTags: new Set(),
   contactText: "",
   lightboxImages: [],
   lightboxIndex: 0,
@@ -34,7 +35,7 @@ document.addEventListener("DOMContentLoaded", init);
 async function init() {
   elements.soldToggle.addEventListener("change", () => {
     state.hideSold = elements.soldToggle.checked;
-    updateSoldVisibility();
+    updateVisibility();
   });
 
   document
@@ -94,6 +95,8 @@ async function loadProduct(item) {
 
   return {
     id: item.id,
+    category: item.category || "Otros",
+    tags: item.tags || [],
     name: fields.name || prettifyId(item.id),
     notes: fields.notes,
     price: fields.price,
@@ -116,6 +119,8 @@ function parseProductText(rawText) {
     );
   }
 
+  while (lines.length && /^@(category|tags):/.test(lines[lines.length - 1])) lines.pop();
+
   const name = (lines[0] || "").trim();
   const notes = (lines[1] || "").trim();
   const remaining = lines.slice(2);
@@ -128,27 +133,71 @@ function parseProductText(rawText) {
 }
 
 function renderProducts() {
-  elements.grid.innerHTML = "";
-
-  if (!state.products.length) {
-    elements.statusMessage.textContent = "Todavía no hay artículos cargados.";
-    return;
+  elements.grid.replaceChildren();
+  const nav = document.querySelector("#section-nav");
+  const filters = document.querySelector("#tag-filters");
+  nav.replaceChildren();
+  filters.replaceChildren();
+  const groups = new Map();
+  for (const product of state.products) {
+    if (!groups.has(product.category)) groups.set(product.category, []);
+    groups.get(product.category).push(product);
   }
-
-  elements.statusMessage.textContent = `${state.products.length} artículos cargados.`;
-  const fragment = document.createDocumentFragment();
-  state.products.forEach((product) => fragment.appendChild(createProductCard(product)));
-  elements.grid.appendChild(fragment);
-  updateSoldVisibility();
+  let index = 0;
+  for (const [category, products] of groups) {
+    const section = document.createElement("section");
+    section.className = "product-section";
+    section.id = `category-${++index}`;
+    const heading = document.createElement("h3");
+    heading.textContent = category;
+    heading.id = `${section.id}-title`;
+    section.setAttribute("aria-labelledby", heading.id);
+    const grid = document.createElement("div");
+    grid.className = "product-grid";
+    products.forEach(product => grid.appendChild(createProductCard(product)));
+    section.append(heading, grid);
+    elements.grid.appendChild(section);
+    const link = document.createElement("a");
+    link.href = `#${section.id}`;
+    link.textContent = category;
+    nav.appendChild(link);
+  }
+  const tags = [...new Set(state.products.flatMap(p => p.tags))].sort((a,b) => a.localeCompare(b, "es"));
+  for (const tag of tags) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = tag;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      if (state.selectedTags.has(tag)) state.selectedTags.delete(tag);
+      else state.selectedTags.add(tag);
+      button.setAttribute("aria-pressed", String(state.selectedTags.has(tag)));
+      updateVisibility();
+    });
+    filters.appendChild(button);
+  }
+  if (tags.length) {
+    const reset = document.createElement("button");
+    reset.type = "button";
+    reset.textContent = "Quitar filtros";
+    reset.addEventListener("click", () => {
+      state.selectedTags.clear();
+      filters.querySelectorAll("[aria-pressed]").forEach(b => b.setAttribute("aria-pressed", "false"));
+      updateVisibility();
+    });
+    filters.appendChild(reset);
+  }
+  updateVisibility();
 }
 
 function createProductCard(product) {
   const card = document.createElement("article");
   card.className = "product-card";
+  card.dataset.tags = JSON.stringify(product.tags);
   card.dataset.sold = String(isSold(product.status));
   if (isSold(product.status)) card.classList.add("is-sold");
 
-  const title = document.createElement("h3");
+  const title = document.createElement("h4");
   title.textContent = product.name;
 
   const media = document.createElement("div");
@@ -157,6 +206,13 @@ function createProductCard(product) {
 
   const body = document.createElement("div");
   body.className = "product-card__body";
+
+  if (product.price && !isSold(product.status)) {
+    const price = document.createElement("p");
+    price.className = "price-tag";
+    price.textContent = product.price;
+    body.appendChild(price);
+  }
 
   if (product.notes) {
     const note = document.createElement("p");
@@ -184,13 +240,6 @@ function setupMedia(media, product) {
     badge.className = isSold(product.status) ? "badge is-sold" : "badge";
     badge.textContent = product.status;
     media.appendChild(badge);
-  }
-
-  if (product.price && !isSold(product.status)) {
-    const price = document.createElement("p");
-    price.className = "price-tag";
-    price.textContent = product.price;
-    media.appendChild(price);
   }
 
   if (!product.images.length) {
@@ -311,13 +360,24 @@ function whatsappIcon() {
   return span;
 }
 
-function updateSoldVisibility() {
-  document.querySelectorAll(".product-card").forEach((card) => {
-    card.classList.toggle(
-      "is-hidden",
-      state.hideSold && card.dataset.sold === "true"
-    );
+function updateVisibility() {
+  let visible = 0;
+  document.querySelectorAll(".product-section").forEach(section => {
+    let count = 0;
+    section.querySelectorAll(".product-card").forEach(card => {
+      const tags = JSON.parse(card.dataset.tags);
+      const hidden = (state.hideSold && card.dataset.sold === "true") ||
+        [...state.selectedTags].some(tag => !tags.includes(tag));
+      card.classList.toggle("is-hidden", hidden);
+      if (!hidden) count++;
+    });
+    section.hidden = count === 0;
+    const link = document.querySelector(`#section-nav a[href="#${section.id}"]`);
+    if (link) link.hidden = section.hidden;
+    visible += count;
   });
+  elements.statusMessage.textContent = !state.products.length ? "Todavía no hay artículos cargados." :
+    visible ? `${visible} de ${state.products.length} artículos.` : "No hay artículos que coincidan con los filtros.";
 }
 
 function isSold(status) {

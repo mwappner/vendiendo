@@ -14,6 +14,23 @@ generated `content/products.json` manifest.
 - Product images use the same stem as the product text file, such as
   `baul.jpeg`, `catre_1.jpeg`, and `catre_2.jpeg`.
 
+Optional metadata goes after the status line:
+
+```text
+Jade
+Ejemplar adulto con maceta.
+$18.000
+Altura: 50 cm
+DISPONIBLE
+@category: Suculentas y cactus
+@tags: Exterior, Grande
+```
+
+Categories and tags are inferred from the inventory. Categories appear in order
+of first occurrence (product files are sorted by filename). Tags are comma-separated
+and filters combine with AND. Use consistent spelling. Old files without metadata
+remain supported and appear under Otros. Rebuild the manifest after editing metadata.
+
 Supported image formats are `.png`, `.jpg`, `.jpeg`, and `.webp`.
 
 ## Build The Manifest

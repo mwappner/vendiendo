@@ -1,142 +1,341 @@
 [
   {
-    "id": "baul",
-    "text": "baul.txt",
+    "id": "combo",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "combo.txt",
     "images": [
-      "baul.jpeg"
+      "combo.jpg"
     ]
   },
   {
-    "id": "biblioteca",
-    "text": "biblioteca.txt",
+    "id": "planta_01",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
+    ],
+    "text": "planta_01.txt",
     "images": [
-      "biblioteca.jpeg"
+      "planta_01_1.jpg",
+      "planta_01_2.jpg",
+      "planta_01_3.jpg"
     ]
   },
   {
-    "id": "bici",
-    "text": "bici.txt",
+    "id": "planta_02",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
+    ],
+    "text": "planta_02.txt",
     "images": [
-      "bici_1.jpeg",
-      "bici_2.jpeg"
+      "planta_02_1.jpg",
+      "planta_02_2.jpg"
     ]
   },
   {
-    "id": "cajonera_madera",
-    "text": "cajonera_madera.txt",
+    "id": "planta_03",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "planta_03.txt",
     "images": [
-      "cajonera_madera.jpeg"
+      "planta_03_1.jpg",
+      "planta_03_2.jpg",
+      "planta_03_3.jpg"
     ]
   },
   {
-    "id": "cajonera_negra",
-    "text": "cajonera_negra.txt",
+    "id": "planta_04",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "planta_04.txt",
     "images": [
-      "cajonera_negra.jpeg"
+      "planta_04.jpg"
     ]
   },
   {
-    "id": "cama_baja",
-    "text": "cama_baja.txt",
+    "id": "planta_05",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "planta_05.txt",
     "images": [
-      "cama_baja.jpg"
+      "planta_05.jpg"
     ]
   },
   {
-    "id": "cama_madera",
-    "text": "cama_madera.txt",
+    "id": "planta_06",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "planta_06.txt",
     "images": [
-      "cama_madera.jpg"
+      "planta_06_1.jpg",
+      "planta_06_2.jpg"
     ]
   },
   {
-    "id": "catre",
-    "text": "catre.txt",
+    "id": "planta_07",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "planta_07.txt",
     "images": [
-      "catre_1.jpeg",
-      "catre_2.jpeg"
+      "planta_07_1.jpg",
+      "planta_07_2.jpg",
+      "planta_07_3.jpg"
     ]
   },
   {
-    "id": "escritorio_computadora_cajones",
-    "text": "escritorio_computadora_cajones.txt",
+    "id": "planta_08",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "planta_08.txt",
     "images": [
-      "escritorio_computadora_cajones.jpeg"
+      "planta_08_1.jpg",
+      "planta_08_4.jpg"
     ]
   },
   {
-    "id": "escritorio_grande",
-    "text": "escritorio_grande.txt",
+    "id": "planta_09",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "planta_09.txt",
     "images": [
-      "escritorio_grande.jpeg"
+      "planta_09.jpg"
     ]
   },
   {
-    "id": "escritorio_melamina",
-    "text": "escritorio_melamina.txt",
+    "id": "planta_10",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "planta_10.txt",
     "images": [
-      "escritorio_melamina.jpg"
+      "planta_10_1.jpg",
+      "planta_10_2.jpg",
+      "planta_10_3.jpg"
     ]
   },
   {
-    "id": "mesa_comedor",
-    "text": "mesa_comedor.txt",
+    "id": "planta_11",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "planta_11.txt",
     "images": [
-      "mesa_comedor_1.jpeg",
-      "mesa_comedor_2.jpeg"
+      "planta_11_1.jpg",
+      "planta_11_2.jpg"
     ]
   },
   {
-    "id": "mesa_ratona_grande",
-    "text": "mesa_ratona_grande.txt",
+    "id": "planta_12",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
+    ],
+    "text": "planta_12.txt",
     "images": [
-      "mesa_ratona_grande_1.jpeg",
-      "mesa_ratona_grande_2.jpeg"
+      "planta_12_1.jpg",
+      "planta_12_2.jpg",
+      "planta_12_3.jpg"
     ]
   },
   {
-    "id": "mesa_ratona_plegable",
-    "text": "mesa_ratona_plegable.txt",
+    "id": "planta_13",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "planta_13.txt",
     "images": [
-      "mesa_ratona_plegable.jpeg"
+      "planta_13_1.jpg",
+      "planta_13_2.jpg"
     ]
   },
   {
-    "id": "mesas_arpillera",
-    "text": "mesas_arpillera.txt",
+    "id": "planta_14",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Interior",
+      "Suculenta"
+    ],
+    "text": "planta_14.txt",
     "images": [
-      "mesas_arpillera.jpeg"
+      "planta_14.jpg"
     ]
   },
   {
-    "id": "mueble",
-    "text": "mueble.txt",
+    "id": "planta_15",
+    "category": "Otras plantas",
+    "tags": [
+      "Exterior",
+      "Combinada"
+    ],
+    "text": "planta_15.txt",
     "images": [
-      "mueble_1.jpeg",
-      "mueble_2.jpg"
+      "planta_15.jpg"
     ]
   },
   {
-    "id": "mueble_guardado",
-    "text": "mueble_guardado.txt",
+    "id": "planta_16",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Colgante"
+    ],
+    "text": "planta_16.txt",
     "images": [
-      "mueble_guardado.jpg"
+      "planta_16.jpg"
     ]
   },
   {
-    "id": "silla_escritorio",
-    "text": "silla_escritorio.txt",
+    "id": "planta_17",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Grande"
+    ],
+    "text": "planta_17.txt",
     "images": [
-      "silla_escritorio_1.jpeg",
-      "silla_escritorio_2.jpeg",
-      "silla_escritorio_3.jpeg"
+      "planta_17.jpg"
     ]
   },
   {
-    "id": "sillones",
-    "text": "sillones.txt",
+    "id": "planta_18",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_18.txt",
     "images": [
-      "sillones.jpg"
+      "planta_18.jpg"
+    ]
+  },
+  {
+    "id": "planta_19",
+    "category": "Otras plantas",
+    "tags": [
+      "Exterior"
+    ],
+    "text": "planta_19.txt",
+    "images": [
+      "planta_19_1.jpg",
+      "planta_19_2.jpg"
+    ]
+  },
+  {
+    "id": "planta_20",
+    "category": "Begonias",
+    "tags": [
+      "Interior"
+    ],
+    "text": "planta_20.txt",
+    "images": [
+      "planta_20_1.jpg",
+      "planta_20_2.jpg"
+    ]
+  },
+  {
+    "id": "planta_21",
+    "category": "Begonias",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_21.txt",
+    "images": [
+      "planta_21.jpg"
+    ]
+  },
+  {
+    "id": "planta_22",
+    "category": "Begonias",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_22.txt",
+    "images": [
+      "planta_22.jpg"
+    ]
+  },
+  {
+    "id": "planta_23",
+    "category": "Begonias",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_23.txt",
+    "images": [
+      "planta_23.jpg"
+    ]
+  },
+  {
+    "id": "planta_24",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_24.txt",
+    "images": [
+      "planta_24_1.jpg"
+    ]
+  },
+  {
+    "id": "planta_25",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "planta_25.txt",
+    "images": [
+      "planta_25.jpg"
     ]
   }
 ]

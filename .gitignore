@@ -1,0 +1,4 @@
+inventarios/
+
+# Ignore subdirectories of resources, keep direct files
+/resources/*/
