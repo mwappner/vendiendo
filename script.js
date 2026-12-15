@@ -274,11 +274,13 @@ function setupMedia(media, product) {
   const next = carouselButton("›", "Imagen siguiente", "carousel-button--next");
   const counter = document.createElement("span");
   counter.className = "image-counter";
+  const counterValue = document.createElement("span");
+  counter.append(galleryIcon(), counterValue);
 
   const showImage = (nextIndex) => {
     activeIndex = (nextIndex + product.images.length) % product.images.length;
     image.src = product.images[activeIndex];
-    counter.textContent = `${activeIndex + 1} / ${product.images.length}`;
+    counterValue.textContent = `${activeIndex + 1} / ${product.images.length}`;
   };
 
   media.addEventListener("pointerdown", (event) => {
@@ -316,6 +318,21 @@ function carouselButton(text, label, modifier) {
   button.setAttribute("aria-label", label);
   button.textContent = text;
   return button;
+}
+
+function galleryIcon() {
+  const span = document.createElement("span");
+  span.className = "gallery-icon";
+  span.setAttribute("aria-hidden", "true");
+  span.innerHTML = `
+    <svg viewBox="0 0 24 24" focusable="false">
+      <rect x="3" y="3" width="14" height="14" rx="2" />
+      <rect x="7" y="7" width="14" height="14" rx="2" />
+      <circle cx="12" cy="12" r="1.5" />
+      <path d="m9 18 3.5-3.5 2.5 2.5 1.5-1.5L20 19" />
+    </svg>
+  `;
+  return span;
 }
 
 function detail(label, value) {
