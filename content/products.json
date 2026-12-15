@@ -1,341 +1,341 @@
 [
   {
-    "id": "combo",
-    "category": "Otras plantas",
-    "tags": [
-      "Interior",
-      "Grande"
-    ],
-    "text": "combo.txt",
-    "images": [
-      "combo.jpg"
-    ]
-  },
-  {
-    "id": "planta_01",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada",
-      "Colgante"
-    ],
-    "text": "planta_01.txt",
-    "images": [
-      "planta_01_1.jpg",
-      "planta_01_2.jpg",
-      "planta_01_3.jpg"
-    ]
-  },
-  {
-    "id": "planta_02",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada",
-      "Colgante"
-    ],
-    "text": "planta_02.txt",
-    "images": [
-      "planta_02_1.jpg",
-      "planta_02_2.jpg"
-    ]
-  },
-  {
-    "id": "planta_03",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada"
-    ],
-    "text": "planta_03.txt",
-    "images": [
-      "planta_03_1.jpg",
-      "planta_03_2.jpg",
-      "planta_03_3.jpg"
-    ]
-  },
-  {
-    "id": "planta_04",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada"
-    ],
-    "text": "planta_04.txt",
-    "images": [
-      "planta_04.jpg"
-    ]
-  },
-  {
-    "id": "planta_05",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta"
-    ],
-    "text": "planta_05.txt",
-    "images": [
-      "planta_05.jpg"
-    ]
-  },
-  {
-    "id": "planta_06",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada"
-    ],
-    "text": "planta_06.txt",
-    "images": [
-      "planta_06_1.jpg",
-      "planta_06_2.jpg"
-    ]
-  },
-  {
-    "id": "planta_07",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta"
-    ],
-    "text": "planta_07.txt",
-    "images": [
-      "planta_07_1.jpg",
-      "planta_07_2.jpg",
-      "planta_07_3.jpg"
-    ]
-  },
-  {
-    "id": "planta_08",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta"
-    ],
-    "text": "planta_08.txt",
-    "images": [
-      "planta_08_1.jpg",
-      "planta_08_4.jpg"
-    ]
-  },
-  {
-    "id": "planta_09",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta"
-    ],
-    "text": "planta_09.txt",
-    "images": [
-      "planta_09.jpg"
-    ]
-  },
-  {
-    "id": "planta_10",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada"
-    ],
-    "text": "planta_10.txt",
-    "images": [
-      "planta_10_1.jpg",
-      "planta_10_2.jpg",
-      "planta_10_3.jpg"
-    ]
-  },
-  {
-    "id": "planta_11",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada"
-    ],
-    "text": "planta_11.txt",
-    "images": [
-      "planta_11_1.jpg",
-      "planta_11_2.jpg"
-    ]
-  },
-  {
-    "id": "planta_12",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta",
-      "Combinada",
-      "Colgante"
-    ],
-    "text": "planta_12.txt",
-    "images": [
-      "planta_12_1.jpg",
-      "planta_12_2.jpg",
-      "planta_12_3.jpg"
-    ]
-  },
-  {
-    "id": "planta_13",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Exterior",
-      "Suculenta"
-    ],
-    "text": "planta_13.txt",
-    "images": [
-      "planta_13_1.jpg",
-      "planta_13_2.jpg"
-    ]
-  },
-  {
-    "id": "planta_14",
-    "category": "Suculentas y cactus",
-    "tags": [
-      "Interior",
-      "Suculenta"
-    ],
-    "text": "planta_14.txt",
-    "images": [
-      "planta_14.jpg"
-    ]
-  },
-  {
-    "id": "planta_15",
+    "id": "achira_helechito",
     "category": "Otras plantas",
     "tags": [
       "Exterior",
       "Combinada"
     ],
-    "text": "planta_15.txt",
+    "text": "achira_helechito.txt",
     "images": [
-      "planta_15.jpg"
+      "achira_helechito.jpg"
     ]
   },
   {
-    "id": "planta_16",
-    "category": "Otras plantas",
-    "tags": [
-      "Interior",
-      "Colgante"
-    ],
-    "text": "planta_16.txt",
-    "images": [
-      "planta_16.jpg"
-    ]
-  },
-  {
-    "id": "planta_17",
+    "id": "aloe_arbustivo",
     "category": "Suculentas y cactus",
     "tags": [
       "Exterior",
       "Suculenta",
       "Grande"
     ],
-    "text": "planta_17.txt",
+    "text": "aloe_arbustivo.txt",
     "images": [
-      "planta_17.jpg"
+      "aloe_arbustivo.jpg"
     ]
   },
   {
-    "id": "planta_18",
+    "id": "aloe_moteado",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "aloe_moteado.txt",
+    "images": [
+      "aloe_moteado.jpg"
+    ]
+  },
+  {
+    "id": "bambu",
     "category": "Otras plantas",
     "tags": [
       "Interior",
       "Grande"
     ],
-    "text": "planta_18.txt",
+    "text": "bambu.txt",
     "images": [
-      "planta_18.jpg"
+      "bambu.jpg"
     ]
   },
   {
-    "id": "planta_19",
-    "category": "Otras plantas",
+    "id": "begonia_ala_angel",
+    "category": "Begonias",
     "tags": [
-      "Exterior"
+      "Interior",
+      "Grande"
     ],
-    "text": "planta_19.txt",
+    "text": "begonia_ala_angel.txt",
     "images": [
-      "planta_19_1.jpg",
-      "planta_19_2.jpg"
+      "begonia_ala_angel.jpg"
     ]
   },
   {
-    "id": "planta_20",
+    "id": "begonia_estrella",
     "category": "Begonias",
     "tags": [
       "Interior"
     ],
-    "text": "planta_20.txt",
+    "text": "begonia_estrella.txt",
     "images": [
-      "planta_20_1.jpg",
-      "planta_20_2.jpg"
+      "begonia_estrella_1.jpg",
+      "begonia_estrella_2.jpg"
     ]
   },
   {
-    "id": "planta_21",
+    "id": "begonia_lunares",
     "category": "Begonias",
     "tags": [
       "Interior",
       "Grande"
     ],
-    "text": "planta_21.txt",
+    "text": "begonia_lunares.txt",
     "images": [
-      "planta_21.jpg"
+      "begonia_lunares.jpg"
     ]
   },
   {
-    "id": "planta_22",
+    "id": "begonia_maculata",
     "category": "Begonias",
     "tags": [
       "Interior",
       "Grande"
     ],
-    "text": "planta_22.txt",
+    "text": "begonia_maculata.txt",
     "images": [
-      "planta_22.jpg"
+      "begonia_maculata.jpg"
     ]
   },
   {
-    "id": "planta_23",
-    "category": "Begonias",
+    "id": "crasula_colgante",
+    "category": "Suculentas y cactus",
     "tags": [
-      "Interior",
-      "Grande"
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
     ],
-    "text": "planta_23.txt",
+    "text": "crasula_colgante.txt",
     "images": [
-      "planta_23.jpg"
+      "crasula_colgante_1.jpg",
+      "crasula_colgante_2.jpg"
     ]
   },
   {
-    "id": "planta_24",
+    "id": "crasula_rastrera",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "crasula_rastrera.txt",
+    "images": [
+      "crasula_rastrera_1.jpg",
+      "crasula_rastrera_2.jpg"
+    ]
+  },
+  {
+    "id": "dracena_marginata",
     "category": "Otras plantas",
     "tags": [
       "Interior",
       "Grande"
     ],
-    "text": "planta_24.txt",
+    "text": "dracena_marginata.txt",
     "images": [
-      "planta_24_1.jpg"
+      "dracena_marginata.jpg"
     ]
   },
   {
-    "id": "planta_25",
+    "id": "echeveria_aterciopelada",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "echeveria_aterciopelada.txt",
+    "images": [
+      "echeveria_aterciopelada_1.jpg",
+      "echeveria_aterciopelada_2.jpg"
+    ]
+  },
+  {
+    "id": "escalera_combo",
     "category": "Otras plantas",
     "tags": [
       "Interior",
       "Grande"
     ],
-    "text": "planta_25.txt",
+    "text": "escalera_combo.txt",
     "images": [
-      "planta_25.jpg"
+      "escalera_combo.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_1",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
+    ],
+    "text": "jardin_sucus_1.txt",
+    "images": [
+      "jardin_sucus_1_1.jpg",
+      "jardin_sucus_1_2.jpg",
+      "jardin_sucus_1_3.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_2",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "jardin_sucus_2.txt",
+    "images": [
+      "jardin_sucus_2_1.jpg",
+      "jardin_sucus_2_2.jpg",
+      "jardin_sucus_2_3.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_3",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "jardin_sucus_3.txt",
+    "images": [
+      "jardin_sucus_3.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_4",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "jardin_sucus_4.txt",
+    "images": [
+      "jardin_sucus_4.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_5",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "jardin_sucus_5.txt",
+    "images": [
+      "jardin_sucus_5_1.jpg",
+      "jardin_sucus_5_4.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_6",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "jardin_sucus_6.txt",
+    "images": [
+      "jardin_sucus_6_1.jpg",
+      "jardin_sucus_6_2.jpg",
+      "jardin_sucus_6_3.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_7",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada"
+    ],
+    "text": "jardin_sucus_7.txt",
+    "images": [
+      "jardin_sucus_7_1.jpg",
+      "jardin_sucus_7_2.jpg"
+    ]
+  },
+  {
+    "id": "jardin_sucus_8",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta",
+      "Combinada",
+      "Colgante"
+    ],
+    "text": "jardin_sucus_8.txt",
+    "images": [
+      "jardin_sucus_8_1.jpg",
+      "jardin_sucus_8_2.jpg",
+      "jardin_sucus_8_3.jpg"
+    ]
+  },
+  {
+    "id": "lengua_suegra",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Interior",
+      "Suculenta"
+    ],
+    "text": "lengua_suegra.txt",
+    "images": [
+      "lengua_suegra.jpg"
+    ]
+  },
+  {
+    "id": "lirio_blanco",
+    "category": "Otras plantas",
+    "tags": [
+      "Exterior"
+    ],
+    "text": "lirio_blanco.txt",
+    "images": [
+      "lirio_blanco_1.jpg",
+      "lirio_blanco_2.jpg"
+    ]
+  },
+  {
+    "id": "orejita_gato",
+    "category": "Suculentas y cactus",
+    "tags": [
+      "Exterior",
+      "Suculenta"
+    ],
+    "text": "orejita_gato.txt",
+    "images": [
+      "orejita_gato_1.jpg",
+      "orejita_gato_2.jpg",
+      "orejita_gato_3.jpg"
+    ]
+  },
+  {
+    "id": "palo_agua",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Grande"
+    ],
+    "text": "palo_agua.txt",
+    "images": [
+      "palo_agua.jpg"
+    ]
+  },
+  {
+    "id": "potus_grande",
+    "category": "Otras plantas",
+    "tags": [
+      "Interior",
+      "Colgante"
+    ],
+    "text": "potus_grande.txt",
+    "images": [
+      "potus_grande.jpg"
     ]
   }
 ]
