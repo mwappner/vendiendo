@@ -267,6 +267,17 @@ h2 {
   display: none;
 }
 
+.product-card.is-sold {
+  border-color: #747874;
+  background: #f0f1ee;
+  box-shadow: 7px 9px 0 rgba(78, 82, 78, 0.18), 0 20px 40px rgba(65, 69, 65, 0.16);
+  filter: grayscale(1);
+}
+
+.product-card.is-sold:hover {
+  box-shadow: 8px 11px 0 rgba(78, 82, 78, 0.2), 0 22px 44px rgba(65, 69, 65, 0.18);
+}
+
 .product-card h4 {
   margin: 0;
   padding: 1.05rem 1.05rem 0.85rem;
@@ -293,8 +304,13 @@ h2 {
   cursor: zoom-in;
 }
 
+.product-card.is-sold .media {
+  background: #f7f7f4;
+}
+
 .product-card.is-sold .media img {
-  filter: grayscale(1);
+  opacity: .58;
+  filter: grayscale(1) contrast(.72) brightness(1.12);
 }
 
 .placeholder {

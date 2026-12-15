@@ -33,6 +33,8 @@ const elements = {
 document.addEventListener("DOMContentLoaded", init);
 
 async function init() {
+  state.hideSold = elements.soldToggle.checked;
+
   elements.soldToggle.addEventListener("change", () => {
     state.hideSold = elements.soldToggle.checked;
     updateVisibility();

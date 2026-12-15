@@ -281,7 +281,8 @@
     "category": "Suculentas y cactus",
     "tags": [
       "Interior",
-      "Suculenta"
+      "Suculenta",
+      "Grande"
     ],
     "text": "lengua_suegra.txt",
     "images": [
@@ -331,7 +332,8 @@
     "category": "Otras plantas",
     "tags": [
       "Interior",
-      "Colgante"
+      "Colgante",
+      "Grande"
     ],
     "text": "potus_grande.txt",
     "images": [
